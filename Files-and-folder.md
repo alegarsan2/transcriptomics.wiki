@@ -1,9 +1,9 @@
 ##List of pipeline folders
 data: 	input datasets (networks in edge_lists, extra node features optionally (node_attributes), and the labeled protein coding genes based on the disease gene list (train_node_labels) and optionally the test set genes (test_node_labels).
 
-parameters:	parametrization of the models.
+> parameters:	parametrization of the models.
 
-src:	core code of Tiresias. Includes all models, bagging, LOOCV, artifacts folder creation (intermediate files), mlruns visualization folder creation (AUC of the cumulative distribution curve, positive label ranks, assessment metrics such as Wilcoxon rank-sum and signed-rank, Pearson’s and Spearman’s coefficients). 
+> src:	core code of Tiresias. Includes all models, bagging, LOOCV, artifacts folder creation (intermediate files), mlruns visualization folder creation (AUC of the cumulative distribution curve, positive label ranks, assessment metrics such as Wilcoxon rank-sum and signed-rank, Pearson’s and Spearman’s coefficients). 
 
 ##List of pipeline files
 README: 	instructions for Tiresias installation and use.
