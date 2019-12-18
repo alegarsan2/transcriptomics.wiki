@@ -8,7 +8,7 @@
     c. Your choice of models to run: True, for running False, for dropping
 
 2) If needed, edit the Makefile: in order to use part of the provided pipeline, remove the part you do not want to use from the last line. 
-For example, if you do not have a test set: 
+For example, if you do not have a test set:   
 `.PHONY: data-multi-layer data-merged-layer data random-walks embeddings validation test predict pipeline node2vec-image`  
 becomes  
 `.PHONY: data-multi-layer data-merged-layer data random-walks embeddings validation predict pipeline node2vec-image`  
