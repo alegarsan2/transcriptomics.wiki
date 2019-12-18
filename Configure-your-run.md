@@ -13,6 +13,6 @@ For example, if you do not have a test set:
 becomes  
 `.PHONY: data-multi-layer data-merged-layer data random-walks embeddings validation predict pipeline node2vec-image`  
 and  
-`pipeline: $(MAKE) data random-walks embeddings validation test predict`
-becomes
+`pipeline: $(MAKE) data random-walks embeddings validation test predict`  
+becomes  
 `pipeline: $(MAKE) data random-walks embeddings validation predict`
