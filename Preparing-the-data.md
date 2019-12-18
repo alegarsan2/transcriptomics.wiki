@@ -1,3 +1,8 @@
+Prepare your data
+- Disease gene list
+- Test (hold-out) set of disease genes (optional)
+- Any user-provided or already supplied networks (optional)
+- Any user-provided or already supplied extra features (optional)
 Map the genes of all pre-requisites to the index number of each gene provided in the file our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv. The disease gene list has the form of the entire protein coding gene list with 2 columns: (A) the index numbers of genes, and (b) the labels corresponding to the disease gene list (0 for non-included genes, 1 for disease genes). See train_node_labels.tsv as example. 
 In R:
 Load the protein coding gene list & the disease gene list of interest:
