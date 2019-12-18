@@ -1,29 +1,29 @@
 ## Install & run test
 
-Create your Tiresias directory:
+Create your Tiresias directory:  
 `mkdir Tiresias`
 
-Clone the git repository: 
-`git clone https://github.com/RausellLab/tiresias`
+Clone the git repository:  
+`git clone https://github.com/RausellLab/tiresias`  
 or  
-`git clone git@github.com:RausellLab/Tiresias.git`
+`git clone git@github.com:RausellLab/Tiresias.git`  
 
 Enter the git directory:  
 `cd Tiresias/`
 
-Setup your conda environment and activate it:
+Setup your conda environment and activate it:  
 `conda env create -f environment.yml && conda activate tiresias`
 
-Pull node2vec docker image:
+Pull node2vec docker image:  
 `make node2vec-image`
 
-If docker is not found, try first to run:
+If docker is not found, try first to run:  
 `python3 -m pip install --user docker`
 
-Run test with the dummy data provided to make sure Tiresias is ready to use:
+Run test with the dummy data provided to make sure Tiresias is ready to use:  
 `make pipeline`
 
-See the results (with MLFlow: https://mlflow.org/):
+See the results (with MLFlow: https://mlflow.org/):  
 `mlflow ui`
 Go to **http://localhost:5000/** in your web browser.
 
