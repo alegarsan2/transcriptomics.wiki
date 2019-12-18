@@ -1,14 +1,14 @@
-##Install & run test
-***
+## Install & run test
+
 Create your Tiresias directory:
 `mkdir Tiresias`
 
-Clone the git repository:
+Clone the git repository: 
 `git clone https://github.com/RausellLab/tiresias`
-or
+or  
 `git clone git@github.com:RausellLab/Tiresias.git`
 
-Enter the git directory:
+Enter the git directory:  
 `cd Tiresias/`
 
 Setup your conda environment and activate it:
