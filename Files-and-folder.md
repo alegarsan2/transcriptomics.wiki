@@ -26,20 +26,20 @@ _layer*.tsv_: 	network examples. Each network is in a tab-delimited file with 3 
 _parameters/_
 _features_:	file with random walks and skip gram (embeddings) parameters.
 
-_models_validation_:	file with all model parameters for the runs of the validation step of the pipeline, the run on the disease gene list.
+_models_validation_:	file with all model parameters for the runs of the validation step of the pipeline, the run on the disease gene list.  
 
-_models_test_:	file with all model parameters for the runs for the optional test step of the pipeline, the run on the test set gene list.
+_models_test_:	file with all model parameters for the runs for the optional test step of the pipeline, the run on the test set gene list.  
 
-## List of model configurations
-_direct neighbors_:	label propagation method- no learning
-_label_spreading_: 	label propagation method- no learning
-_rwr_: 	random walk with restart- no learning
-_bagging_gcn_: 	graph convolutional networks
-_bagging_gcn_with_attributes_: 	graph convolutional networks, with extra gene features
-_rwr_m_: 	random walk with restart for multilayer networks- no learning
-_bagging_rgcn_: 	relational graph convolutional networks for weighted networks
-_bagging_rgcn_with_attributes_: 	relational graph convolutional networks for weighted networks, with extra gene features
-_bagging_logistic_regression_: 	node2vec (embeddings) coupled with logistic regression
-_bagging_logistic_regression_with_attributes_: 	node2vec (embeddings) coupled with logistic regression for learning, with extra gene features
-_bagging_mlp_: 	node2vec (embeddings) coupled with multilayer perceptron (MLP) for learning
-_bagging_mlp_with_attributes_: 	node2vec (embeddings) coupled with multilayer perceptron (MLP) for learning, with extra gene features
+## List of model configurations  
+_direct neighbors_:	label propagation method- no learning  
+_label_spreading_: 	label propagation method- no learning  
+_rwr_: 	random walk with restart- no learning  
+_bagging_gcn_: 	graph convolutional networks  
+_bagging_gcn_with_attributes_: 	graph convolutional networks, with extra gene features  
+_rwr_m_: 	random walk with restart for multilayer networks- no learning  
+_bagging_rgcn_: 	relational graph convolutional networks for weighted networks  
+_bagging_rgcn_with_attributes_: 	relational graph convolutional networks for weighted networks, with extra gene features  
+_bagging_logistic_regression_: 	node2vec (embeddings) coupled with logistic regression  
+_bagging_logistic_regression_with_attributes_: 	node2vec (embeddings) coupled with logistic regression for learning, with extra gene features  
+_bagging_mlp_: 	node2vec (embeddings) coupled with multilayer perceptron (MLP) for learning  
+_bagging_mlp_with_attributes_: 	node2vec (embeddings) coupled with multilayer perceptron (MLP) for learning, with extra gene features  
