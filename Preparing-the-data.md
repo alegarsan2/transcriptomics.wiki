@@ -18,10 +18,10 @@ Match the indexing of the protein coding gene list to the genes in your disease 
 
 3) Repeat for the networks.
 For user-provided networks that are in the form of 3 columns: Gene1, Gene2, weight. Supplied networks are prepared and ready to be used. Load your networks as above and match indexed genes to the 2 gene columns, set column names as “src”, “dst”, “weight”, and remove signed weights. Keep only rows where gene names have an index number.
-`Network1$src <- protein_coding_genes$index[match(Network1$Gene1,protein_coding_genes$Gene)]`
-`Network1$dst <- protein_coding_genes$index[match(Network1$Gene2,protein_coding_genes$Gene)]`
-`Network1[c("Gene1", "Gene2")] <- NULL`
-`names(Network1)<- c("weight", "src", "dst")`
-`Network1<- Network1[,c(2,3,1)]`
-`Network1['weight'] <- gsub("^-","",Network1$weight)`
-`Network1<- Network1 [complete.cases(Network1), ]`
+`Network1$src <- protein_coding_genes$index[match(Network1$Gene1,protein_coding_genes$Gene)]`  
+`Network1$dst <- protein_coding_genes$index[match(Network1$Gene2,protein_coding_genes$Gene)]`  
+`Network1[c("Gene1", "Gene2")] <- NULL`  
+`names(Network1)<- c("weight", "src", "dst")`  
+`Network1<- Network1[,c(2,3,1)]`  
+`Network1['weight'] <- gsub("^-","",Network1$weight)`  
+`Network1<- Network1 [complete.cases(Network1), ]`  
