@@ -5,9 +5,9 @@
 3) Run the Tiresias pipeline:  
 `make pipeline`  
 or run steps separately if you wish:  
-`make data`
-`make random-walks`
-`make embeddings`
-`make validation`
-`make test`
-`make predict`
+`make data`  
+`make random-walks`  
+`make embeddings`  
+`make validation`  
+`make test`  
+`make predict`  
