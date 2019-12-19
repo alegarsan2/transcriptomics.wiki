@@ -16,7 +16,7 @@ Match the indexing of the protein coding gene list to the genes in your disease 
 Disease_gene_list$node <- protein_coding_genes$index[match(Disease_gene_list $Gene,protein_coding_genes$Gene)]
 Disease_gene_list <- Disease_gene_list[complete.cases(Disease_gene_list$Gene),]
 Disease_gene_list[c("Gene_ID","Gene",)])] <- NULL
-``` <p>
+``` </p>
 2. Repeat mapping for the test (hold-out) set when applicable.
 
 3. Repeat for the networks.
