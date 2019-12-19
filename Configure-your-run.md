@@ -7,7 +7,7 @@
         - test_node_labels (optional): same as above with labels from the test set
    c) Your choice of models to run: True, for running False, for dropping
 
-## 2) If needed, edit the Makefile:
+## 2) Edit the Makefile (if needed):
  in order to use part of the provided pipeline, remove the part you do not want to use from the last line. 
 For example, if you do not have a test set:   
     ```Bash
@@ -17,11 +17,11 @@ For example, if you do not have a test set:
     ```Bash
     .PHONY: data-multi-layer data-merged-layer data random-walks embeddings validation predict pipeline node2vec-image
     ```  
-    and
+    and  
     ```Bash
     pipeline: $(MAKE) data random-walks embeddings validation test predict
     ```  
-    becomes
+    becomes  
     ```Bash
     pipeline: $(MAKE) data random-walks embeddings validation predict
     ```
