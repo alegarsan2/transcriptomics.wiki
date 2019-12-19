@@ -3,7 +3,7 @@ Supplied Input Data
 ## 1) Gene sets
 - **Protein coding genes**  
 our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv 
-Columns:
+Columns:  
 Gene		all HGCN names matching the 20760 genes (Ensembl ID-based gene total)
 Gene_ID	GRCh37 Ensembl gene stable ID of the 20760
 index		0-20759, increasing number-coding of each Gene_ID
