@@ -2,7 +2,7 @@
 
     a) Number of CPUs, GPUs, and memory in GB available to run the tool.
     
-    b) Your input data with the absolute or relative path to the files below: 
+    b) Your input data with the absolute or relative path to the files below:  
         - edge lists: networks  
         - node attributes: extra gene features  
         - train_node_labels: labeled protein coding gene list  
