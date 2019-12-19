@@ -1,11 +1,12 @@
 ## 1) Indexing
-The Tiresias framework starts from a provided and/or user-provided. Before starting Tiresias, mapping of the user-provided
+The Tiresias framework starts from a provided and/or user-provided. 
+Before starting Tiresias, mapping of the user-provided
 lists or networks to the provided gene indexing is required. The file our_protein_coding_gene_list_20760genes_all_synonyms_genenames_indexed.tsv 
 includes mapping of HGCN gene names to Ensembl gene IDs to the indexing used in Tiresias. Map the genes from the disease gene list to the protein coding gene list,
- ending up with the entire protein coding gene list with only the index numbers and the labels corresponding to the disease gene list (0 for non-included genes, 1 for disease genes). See train_node_labels.tsv as example. 
+ ending up with the entire protein coding gene list with only the index numbers and the labels corresponding to the disease gene list (0 for non-included genes, 1 for disease genes).
  Similarly, for the test set of genes which is a set of disease genes of the same disease as the main list but not included in the main one (time-capsule evaluation). 
  All provided networks are already indexed accordingly. 
-
+> See [train_node_labels.tsv]() as example. 
  
 ## 2) Setting up the configuration file
 The available computational resources determine the runtime of Tiresias for each selected model. 
