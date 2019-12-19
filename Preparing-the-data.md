@@ -14,6 +14,8 @@ Disease_gene_list <- read.table("./target_disease_gene_list.tsv", header=TRUE, d
 
 Match the indexing of the protein coding gene list to the genes in your disease gene list of target (gene names have to be in HGCN (“Gene” column) or Ensemble (“Gene_ID” column) format), remove rows of genes that were not matched, and keep only the column of the indexed nodes:     
 
+
+
 ```R
 Disease_gene_list$node <- protein_coding_genes$index[match(Disease_gene_list $Gene,protein_coding_genes$Gene)]
 Disease_gene_list <- Disease_gene_list[complete.cases(Disease_gene_list$Gene),]
