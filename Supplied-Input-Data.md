@@ -33,10 +33,10 @@ label: 1 or 0 according to whether it is on your test set gene list or not
 
 
 
-##2) Gene features
+## 2) Gene features
 Following the concept of incorporating as much relevant available data for the genes as possible into the learning process, Tiresias offers the option to add gene information not included in networks. Quantitative features are introduced as node attributes. The features provided are pLI scores, GERP scores, RVIS scores, dn/ds scores, gene age, in vivo essentiality of genes and gene damage index. 
 
-##3) Networks
+## 3) Networks
 - **Protein-Protein Interactions (PPI) network**  
  Based on the idea that molecular interactions can be physical or functional, with physical interactions coming from experiments with a proven binary interaction whereas functional interactions may be coming from homology or other experimental studies, Tiresias provides a PPI network of physical interaction experimentally validated. Tiresias PPI network is constructed from publicly available resources which were merged, filtered to remove duplicates, and then matched to the provided protein coding gene list of 20760 genes. This state-of-the-art PPI network was inspired from [Huang et al.](https://www.sciencedirect.com/science/article/pii/S2405471218300954?via%3Dihub#appsec2), where a protein-protein association network compendium was produced [Network Data Exchange](http://www.ndexbio.org/#/) . After filtering that very network compendium for protein-protein networks that include experimentally-based interactions and are in an edgelist form, we created our own PPI network that, in addition, includes an updated version of [Didier’s original update](github.com/gilles-didier/MolTi), and the [STRING](https://string-db.org/) experiments network filtered for only the high confidence (>700) interactions. In total, our PPI was created based on 25 databases for binary, experimental interactions, removing weights (all data accessed on 07.05.2019).
 
