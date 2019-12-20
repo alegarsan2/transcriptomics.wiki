@@ -15,8 +15,9 @@ Tiresias will find the input datasets when the `config.yml` file is also updated
  node_attributes and test_node_labels are optional choices for Tiresias, therefore these are filled only if the user uses the gene features provided or their own file (indexed accordingly) or provides a test set. 
  The 7 available models and 11 total model configurations can be appointed for the pipeline. 
  The models are selected in “Enable or disable models”, selecting them by _True_ and disabling them by _False_.
-
+> See [`config.yml`](../blob/master/list.txt). 
 ## 3) Setting up the makefile
 To launch Tiresias, a command would do the same as selecting the parts of the Tiresias pipeline to run in the Makefile. 
 The entire pipeline includes loading of the data, random walks and embeddings, validation with LOOCV, testing of the selected models, and predicting the ranking of all protein coding genes in the config file. 
 The entire pipeline includes loading of the data, random walks and embeddings, validation with LOOCV, testing of the selected models, and predicting the ranking of all protein coding genes in the config file. 
+> See [`makefile`](../blob/master/list.txt). 
