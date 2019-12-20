@@ -1,0 +1,8 @@
+  * [Install and run test](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+  * [Files and Folder](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [Guidelines](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+    * [Before launching Tiresias](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+        * [Indexing inputs](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+        * [Setting config file](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+        * [Setting makefile](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+* [Setting makefile](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
