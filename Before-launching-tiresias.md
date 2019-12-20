@@ -6,7 +6,7 @@ includes mapping of HGCN gene names to Ensembl gene IDs to the indexing used in 
  ending up with the entire protein coding gene list with only the index numbers and the labels corresponding to the disease gene list (0 for non-included genes, 1 for disease genes).
  Similarly, for the test set of genes which is a set of disease genes of the same disease as the main list but not included in the main one (time-capsule evaluation). 
  All provided networks are already indexed accordingly. 
-> See [train_node_labels.tsv]() as example. 
+> See [readme](./transcriptomics/list.txt) as example. 
  
 ## 2) Setting up the configuration file
 The available computational resources determine the runtime of Tiresias for each selected model. 
