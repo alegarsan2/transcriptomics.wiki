@@ -1,4 +1,4 @@
-  * [Install and run test](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+  * [Install and run test](Configure-your-run.md)
   * [Files and Folder](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [Guidelines](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Before launching Tiresias](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
