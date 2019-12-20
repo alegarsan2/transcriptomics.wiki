@@ -5,4 +5,6 @@
         * [Indexing inputs](https://github.com/RausellLab/Tiresias/wiki/)
         * [Setting config file](https://github.com/RausellLab/Tiresias/wiki/)
         * [Setting makefile](https://github.com/RausellLab/Tiresias/wiki/)
-* [Setting makefile](https://github.com/RausellLab/Tiresias/wiki/)
+    * [Preparing data](https://github.com/RausellLab/Tiresias/wiki/)
+    * [Launch Tiresias](https://github.com/RausellLab/Tiresias/wiki/)
+    * [Outputs](https://github.com/RausellLab/Tiresias/wiki/)
