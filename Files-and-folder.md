@@ -28,15 +28,16 @@
 * [`models_test`](../blob/master/models_test):	file with all model parameters for the runs for the optional test step of the pipeline, the run on the test set gene list.  
 
 ## List of model configurations  
-`direct neighbors`:	label propagation method- no learning  
-`label_spreading`: 	label propagation method- no learning  
-`rwr`: 	random walk with restart- no learning  
-`bagging_gcn`: 	graph convolutional networks  
-`bagging_gcn_with_attributes`: 	graph convolutional networks, with extra gene features  
-`rwr_m`: 	random walk with restart for multilayer networks- no learning  
-`bagging_rgcn`: 	relational graph convolutional networks for weighted networks  
-`bagging_rgcn_with_attributes`: 	relational graph convolutional networks for weighted networks, with extra gene features  
-`bagging_logistic_regression`: 	node2vec (embeddings) coupled with logistic regression  
-`bagging_logistic_regression_with_attributes`: 	node2vec (embeddings) coupled with logistic regression for learning, with extra gene features  
-`bagging_mlp`: 	node2vec (embeddings) coupled with multilayer perceptron (MLP) for learning  
-`bagging_mlp_with_attributes`: 	node2vec (embeddings) coupled with multilayer perceptron (MLP) for learning, with extra gene features  
+| `direct neighbors`                            | label propagation method- no learning                                                                 |
+|-----------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| `label_spreading`                             | label propagation method- no learning                                                                 |
+| `rwr`                                         | random walk with restart- no learning                                                                 |
+| `bagging_gcn`                                 | graph convolutional networks                                                                          |
+| `bagging_gcn_with_attributes`                 | graph convolutional networks, with extra gene features                                                |
+| `rwr_m`                                       | random walk with restart for multilayer networks- no learning                                         |
+| `bagging_rgcn`                                | relational graph convolutional networks for weighted networks                                         |
+| `bagging_rgcn_with_attributes`                | relational graph convolutional networks for weighted networks, with extra gene features               |
+| `bagging_logistic_regression`                 | node2vec (embeddings) coupled with logistic regression                                                |
+| `bagging_logistic_regression_with_attributes` | node2vec (embeddings) coupled with logistic regression for learning, with extra gene features         |
+| `bagging_mlp`                                 | node2vec (embeddings) coupled with multilayer perceptron (MLP) for learning                           |
+| `bagging_mlp_with_attributes`                 | node2vec (embeddings) coupled with multilayer perceptron (MLP) for learning, wit
