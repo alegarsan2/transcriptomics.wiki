@@ -27,7 +27,7 @@ See the results (with MLFlow: https://mlflow.org/):
 `mlflow ui`
 Go to **http://localhost:5000/** in your web browser.
 
-Once you're done, clean up the intermediary and output files created by the pipeline, otherwise your outputs from your next run will end up being mixed with the run before:
-make clean-all
+Once you're done, clean up the intermediary and output files created by the pipeline, otherwise your outputs from your next run will end up being mixed with the run before:  
+`make clean-all`
 
 After having installed the conda and docker dependencies and cloned the Tiresias git package as presented in the [README](www.asdfas.com) file, and before running it for your disease gene list of interest, check the [Short Guidelines](www.google.es) below and/or the longer ones following for a more comprehensive understanding of each step.
